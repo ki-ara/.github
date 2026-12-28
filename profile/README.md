@@ -1,6 +1,6 @@
 # Ki-ara DDI · Jurassic Science Ltd
 
-Privacy-first AI software and scientific tooling · **London - San Marino - Milano**.
+Privacy-first AI software and scientific tooling · **London - San Marino - Milano** *(United Kingdom - San Marino - Italy)*.
 
 - **Website:** [ki-ara.com](https://ki-ara.com)
 - **Contact:** [info@ki-ara.com](mailto:info@ki-ara.com)
