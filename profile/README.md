@@ -6,6 +6,20 @@ Privacy-first AI software and scientific tooling · **London - San Marino - Mila
 - **Contact:** [info@ki-ara.com](mailto:info@ki-ara.com)
 - **Organization:** Jurassic Science Ltd
 
+## Vision & Architecture
+
+**Ki-ara DDI** is built to augment the individual — never to replace jobs. Acting as a personal, multilingual digital assistant and growing all-in-one portal, it combines complex engineering under the hood with calm, intuitive usability.
+
+- **Human-Inspired Long-Term Memory:** Persistent, individualized long-term memory designed *functionally* (not biologically) like human memory — maintaining context, continuity, and separation per user.
+- **Hallucination Reduction (Goal: Elimination):** Grounded in strict epistemic verification and source discipline, backed by **708 automated tests with 0 failures** — working continuously toward eliminating hallucinations.
+- **All-in-One Integrated Ecosystem:** Everyday and creative applications under one roof, with new apps added on a weekly basis:
+  - Office & productivity suites, web builder, presentation studio, and school management
+  - Music composition tools and dedicated long-form book-writing assistance
+  - Interactive scientific knowledge portals spanning **paleontology, astronomy, anatomy, physics, and chemistry**
+  - Multilingual by design, built so complex workflows stay simple for every individual user
+- **Affordable & Sustainable Economics:** Fair, cost-covering pricing built for everyday accessibility. Power users with exceptional demand can purchase generous additional capacity for **cents**, keeping the platform sustainable without lock-in.
+- **Long-Term Ambition:** Redefining AI by rebuilding and advancing existing paradigms around real human needs — extending step by step toward **affordable robotics for every household**.
+
 ## About this GitHub Organization
 
 Our core platform software is maintained in **private repositories** to protect customer data, security architecture, and intellectual property.
