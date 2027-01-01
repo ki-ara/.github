@@ -29,6 +29,7 @@ Here on our public organization profile, we share small, standalone, dependency-
 - **[`wcag-contrast-utils`](https://github.com/ki-ara/wcag-contrast-utils)** — Lightweight Python utilities for WCAG 2.1 contrast calculation and accessible foreground adjustment.
 - **[`citation-format-validator`](https://github.com/ki-ara/citation-format-validator)** — Pure-Python validator and normalizer for DOI, arXiv, and HTTP(S) source references.
 - **[`clean-text-truncate`](https://github.com/ki-ara/clean-text-truncate)** — Sentence- and word-boundary-safe text truncation without mid-word cuts or dangling articles/pronouns (EN/DE).
+- **[`algebra`](https://github.com/ki-ara/algebra)** — Local open-source AI coding studio for macOS, Windows & Linux with multi-AI support, independent diff review, Git worktrees, LSP, debugger, backups/checkpoints, and automations. No telemetry, MIT license.
 
 ---
 
